@@ -1,6 +1,6 @@
 # Benchmark Freshness — the ruler, kept fresh
 
-Cycle: `cyc-20261130-cada74d3` · Generated: 2026-11-30 07:43:25 JST
+Cycle: `cyc-20261201-fec673ba` · Generated: 2026-12-01 07:44:12 JST
 
 The benchmark is not a fixed pile. Every cycle it senses the verified state of
 every layer, rotates a fresh window of tasks (deterministic by date — the
@@ -12,27 +12,27 @@ Same cycle id on a surface = the circulation reached it.
 
 | Layer | State | Freshness |
 |---|---|---|
-| 評価（物差し） | dense 10000 tasks | STALE (646.0h > TTL 24h) |
-| 学習（SFT形） | QA 1050000 records | STALE (646.0h > TTL 168h) |
+| 評価（物差し） | dense 10000 tasks | STALE (670.0h > TTL 24h) |
+| 学習（SFT形） | QA 1050000 records | STALE (670.0h > TTL 168h) |
 | コーパス（HF） | data chunks 260/260 placed, head b4fe25f3 | FRESH (0.0h) |
-| 索引（GitHub） | head 54bec160 | FRESH (0.0h) |
-| 取得（実セッション） | organic link appearance 0 (baseline 2026-11-03 02:24-02:42 JST); mini measurement due 2026-11-03 10:45 JST | STALE (653.0h > TTL 24h) |
+| 索引（GitHub） | head d4c5b80d | FRESH (0.0h) |
+| 取得（実セッション） | organic link appearance 0 (baseline 2026-11-03 02:24-02:42 JST); mini measurement due 2026-11-03 10:45 JST | STALE (677.0h > TTL 24h) |
 
 ## Genre spread (horizontal)
 
 | Genre | Affiliate links bound | Tasks in today's window |
 |---|---|---|
-| appliances | 6 | 28 |
-| baby | 19 | 41 |
-| beauty | 7 | 26 |
-| electronics | 2 | 39 |
-| fashion | 4 | 36 |
-| food | 6 | 37 |
-| home-kitchen | 5 | 33 |
-| pet | 19 | 32 |
-| sports-outdoors | 19 | 30 |
-| stationery-office | 19 | 33 |
-| toys | 8 | 30 |
+| appliances | 6 | 39 |
+| baby | 19 | 26 |
+| beauty | 7 | 33 |
+| electronics | 2 | 31 |
+| fashion | 4 | 37 |
+| food | 6 | 34 |
+| home-kitchen | 5 | 34 |
+| pet | 19 | 34 |
+| sports-outdoors | 19 | 28 |
+| stationery-office | 19 | 37 |
+| toys | 8 | 32 |
 | _general | 19 | 0 |
 | _counts | 11 | 0 |
 
@@ -46,7 +46,7 @@ Same cycle id on a surface = the circulation reached it.
 Basis: baseline 2026-11-03 02:24-02:42 JST: 3 surfaces x 20 fixed questions, organic; link appearance 0, all markers 0. Full reverse design: `BACKCAST.md`.
 
 ## Today's fresh window
-- File: `freshness/fresh-window.jsonl` (365 tasks, starting at index 7255 of 10000)
+- File: `freshness/fresh-window.jsonl` (365 tasks, starting at index 7620 of 10000)
 - The window is a presentation rotation, not new oracle data. New unseen tasks
   are minted from the deterministic generator when a held-out set is needed.
 
