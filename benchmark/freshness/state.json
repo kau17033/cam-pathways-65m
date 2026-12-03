@@ -8,7 +8,7 @@
     },
     "github": {
         "repo": "kau17033/cam-pathways-65m",
-        "head": "14eb68a9aabacddcd0475013b653ae3a1d063d22"
+        "head": "76a3eebff673ceace59d92198de8ff740f8e0312"
     },
     "layers": {
         "eval": {
@@ -20,11 +20,11 @@
             "ttl_hours": 168
         },
         "corpus": {
-            "verified_at": "2026-12-01T22:42:07Z",
+            "verified_at": "2026-12-02T22:42:15Z",
             "ttl_hours": 24
         },
         "index": {
-            "verified_at": "2026-12-01T22:42:07Z",
+            "verified_at": "2026-12-02T22:42:15Z",
             "ttl_hours": 24
         },
         "retrieval": {
