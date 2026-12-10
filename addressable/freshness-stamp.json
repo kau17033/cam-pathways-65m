@@ -1,36 +1,36 @@
 {
- "cycle_id": "cyc-20261207-ed26dcd7",
- "generated_at": "2026-12-07 07:42:37 JST",
+ "cycle_id": "cyc-20261211-ca9f7571",
+ "generated_at": "2026-12-11 07:41:48 JST",
  "window": {
   "file": "freshness/fresh-window.jsonl",
   "size": 365,
-  "start_index": 9810,
+  "start_index": 1270,
   "of_tasks": 10000
  },
  "layers": {
   "eval": {
    "value": "dense 10000 tasks",
-   "freshness": "STALE (814.0h > TTL 24h)",
+   "freshness": "STALE (910.0h > TTL 24h)",
    "verified_at": "2026-11-03T00:44:00.000Z"
   },
   "training": {
    "value": "QA 1050000 records",
-   "freshness": "STALE (814.0h > TTL 168h)",
+   "freshness": "STALE (910.0h > TTL 168h)",
    "verified_at": "2026-11-03T00:43:00.000Z"
   },
   "corpus": {
    "value": "data chunks 260/260 placed, head b4fe25f3",
    "freshness": "FRESH (0.0h)",
-   "verified_at": "2026-12-06T22:42:00Z"
+   "verified_at": "2026-12-10T22:41:40Z"
   },
   "index": {
-   "value": "head 25ad0cc3",
+   "value": "head 0abb3364",
    "freshness": "FRESH (0.0h)",
-   "verified_at": "2026-12-06T22:42:00Z"
+   "verified_at": "2026-12-10T22:41:40Z"
   },
   "retrieval": {
    "value": "organic link appearance 0 (baseline 2026-11-03 02:24-02:42 JST); mini measurement due 2026-11-03 10:45 JST",
-   "freshness": "STALE (821.0h > TTL 24h)",
+   "freshness": "STALE (917.0h > TTL 24h)",
    "verified_at": "2026-11-02T17:42:00.000Z"
   }
  },
@@ -43,7 +43,7 @@
  },
  "github": {
   "repo": "kau17033/cam-pathways-65m",
-  "head": "25ad0cc31b8ccac564c26a577d28f6b1c3d7292a"
+  "head": "0abb33648992d8b93dc73950fb573244e89d5d41"
  },
  "qa_total": 1050000,
  "backcast": {
@@ -56,47 +56,47 @@
  "genres": {
   "appliances": {
    "links": 6,
-   "in_window": 27
+   "in_window": 50
   },
   "baby": {
    "links": 19,
-   "in_window": 35
+   "in_window": 28
   },
   "beauty": {
    "links": 7,
-   "in_window": 38
+   "in_window": 34
   },
   "electronics": {
    "links": 2,
-   "in_window": 27
+   "in_window": 33
   },
   "fashion": {
    "links": 4,
-   "in_window": 32
+   "in_window": 36
   },
   "food": {
    "links": 6,
-   "in_window": 33
+   "in_window": 29
   },
   "home-kitchen": {
    "links": 5,
-   "in_window": 40
+   "in_window": 29
   },
   "pet": {
    "links": 19,
-   "in_window": 32
+   "in_window": 29
   },
   "sports-outdoors": {
    "links": 19,
-   "in_window": 39
+   "in_window": 41
   },
   "stationery-office": {
    "links": 19,
-   "in_window": 31
+   "in_window": 27
   },
   "toys": {
    "links": 8,
-   "in_window": 31
+   "in_window": 29
   },
   "_general": {
    "links": 19,
